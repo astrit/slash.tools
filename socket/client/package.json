@@ -1,0 +1,31 @@
+{
+  "name": "@slash.tools/socket",
+  "version": "0.0.1",
+  "public": true,
+  "author": {
+    "name": "astrit",
+    "email": "am@astrit.co",
+    "url": "https://astrit.co"
+  },
+  "description": "Connect a page to a Slash Socket server's fields — presence, streams, lists, counters, maps.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "main": "./socket.js",
+  "types": "./socket.d.ts",
+  "exports": {
+    ".": {
+      "types": "./socket.d.ts",
+      "default": "./socket.js"
+    }
+  },
+  "files": [
+    "socket.js",
+    "socket.d.ts"
+  ],
+  "sideEffects": false,
+  "homepage": "https://slash.tools/socket/docs/client",
+  "keywords": ["websocket", "realtime", "presence", "multiplayer", "cursors", "slash"],
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "slash",
+  "displayName": "Slash",
+  "version": "1.0.1",
+  "description": "Let Claude use Slash on your Mac: notes, tasks, boards, reminders, timers, the browser, screenshots and more, with your yes in Slash before anything changes.",
+  "author": {
+    "name": "Slash",
+    "url": "https://slash.tools"
+  },
+  "homepage": "https://slash.tools/ai",
+  "repository": "https://github.com/astrit/slash.tools",
+  "keywords": ["slash", "mac", "notes", "tasks", "board", "reminders"],
+  "mcpServers": "./slash.mcpb",
+  "network": {
+    "hosts": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "@slash.tools/angular",
+  "version": "0.0.2",
+  "public": true,
+  "author": {
+    "name": "astrit",
+    "email": "am@astrit.co",
+    "url": "https://astrit.co"
+  },
+  "description": "Angular bindings for Slash for Web.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "@angular/core": ">=17"
+  },
+  "dependencies": {
+    "@slash.tools/web": "workspace:*"
+  },
+  "devDependencies": {
+    "@angular/core": "^19.0.0",
+    "rxjs": "^7.8.1",
+    "typescript": "^7.0.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

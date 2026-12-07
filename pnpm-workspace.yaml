@@ -1,0 +1,13 @@
+packages:
+  - web/packages/*
+  - web/examples/*
+  - socket/client
+
+# @analogjs/vite-plugin-angular calls require("typescript") without declaring
+# it, so under pnpm it found the root's TypeScript 7, which has no compiler
+# API, and the Angular example failed. As a peer it gets the example's own
+# TypeScript 5.8, as yarn's nohoist gave it before.
+packageExtensions:
+  "@analogjs/vite-plugin-angular":
+    peerDependencies:
+      typescript: "*"

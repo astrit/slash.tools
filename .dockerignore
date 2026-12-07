@@ -1,0 +1,8 @@
+# Docker builds from the repo root (socket/server/Dockerfile) only need the
+# server and the client it embeds.
+*
+!socket/client/socket.js
+!socket/client/socket.d.ts
+!socket/server/Cargo.toml
+!socket/server/src
+!socket/server/templates

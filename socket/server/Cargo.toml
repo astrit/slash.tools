@@ -1,0 +1,29 @@
+[package]
+name = "slash-socket-server"
+version = "1.0.0"
+edition = "2021"
+description = "Slash Socket's field runtime: one manifest in, a real-time server out."
+license-file = "LICENSE.md"
+
+# The library is the runtime itself; Slash Socket (src-tauri) embeds it to
+# serve on your Mac. The binary is the same runtime on its own, for Docker,
+# Fly, Railway, Render or a VPS.
+[lib]
+name = "slash_socket_runtime"
+path = "src/lib.rs"
+
+[[bin]]
+name = "slash-socket-server"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.8", features = ["ws"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "time", "fs", "signal"] }
+tower-http = { version = "0.6", features = ["cors"] }
+serde = { version = "1", features = ["derive"] }
+# preserve_order: fields keep the order the manifest lists them in.
+serde_json = { version = "1", features = ["preserve_order"] }
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.22"
+rand = "0.8"

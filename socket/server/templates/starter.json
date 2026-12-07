@@ -1,0 +1,24 @@
+{
+  "$schema": "https://slash.tools/socket/v1.json",
+  "name": "starter",
+  "title": "Live cursors + chat",
+  "description": "Who's here, everyone's cursor, and a chat that keeps the last 200 messages.",
+  "fields": {
+    "presence": {
+      "type": "presence",
+      "label": "Here now",
+      "shape": { "typing": "boolean?" }
+    },
+    "cursor": {
+      "type": "stream",
+      "label": "Cursors",
+      "shape": { "x": "number(0..1)", "y": "number(0..1)", "text": "string(120)?" }
+    },
+    "chat": {
+      "type": "list",
+      "label": "Chat",
+      "shape": { "text": "string(500)" },
+      "keep": 200
+    }
+  }
+}
