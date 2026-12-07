@@ -1,6 +1,6 @@
 ---
 name: slash-socket
-description: Build live features (presence, cursors, chat, counters, polls, reactions, live status) with Slash Socket — writes the socket manifest, the page code, a visitor-token endpoint when needed, and the deploy recipe for the user's host.
+description: Build live features (presence, cursors, chat, counters, polls, reactions, live status) with Slash Socket. Writes the socket manifest, the page code, a visitor-token endpoint when needed, and the deploy recipe for the user's host.
 ---
 
 # Slash Socket
