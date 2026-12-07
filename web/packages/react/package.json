@@ -1,7 +1,6 @@
 {
   "name": "@slash.tools/react",
   "version": "0.1.0",
-  "public": true,
   "author": {
     "name": "astrit",
     "email": "am@astrit.co",
@@ -9,6 +8,23 @@
   },
   "description": "React bindings for Slash for Web.",
   "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://slash.tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/astrit/slash.tools.git",
+    "directory": "web/packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/astrit/slash.tools/issues"
+  },
+  "keywords": [
+    "quick-type",
+    "keyboard-navigation",
+    "react",
+    "nextjs",
+    "navigation",
+    "slash"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
