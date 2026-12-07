@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" fill="none">
+  <title>slash.tools: the public parts of Slash</title>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="440" rx="28"/></clipPath>
+    <radialGradient id="glow" cx="0.5" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#4F10D6" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#4F10D6" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#4F10D6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.43" cy="0.2" r="0.25">
+      <stop offset="0" stop-color="#39FFE7" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#39FFE7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="440" fill="#ffffff"/>
+    <g stroke="#111113" stroke-opacity="0.07" stroke-width="1"><path d="M640 150 L-860 480"/><path d="M640 150 L-710 480"/><path d="M640 150 L-560 480"/><path d="M640 150 L-410 480"/><path d="M640 150 L-260 480"/><path d="M640 150 L-110 480"/><path d="M640 150 L40 480"/><path d="M640 150 L190 480"/><path d="M640 150 L340 480"/><path d="M640 150 L490 480"/><path d="M640 150 L640 480"/><path d="M640 150 L790 480"/><path d="M640 150 L940 480"/><path d="M640 150 L1090 480"/><path d="M640 150 L1240 480"/><path d="M640 150 L1390 480"/><path d="M640 150 L1540 480"/><path d="M640 150 L1690 480"/><path d="M640 150 L1840 480"/><path d="M640 150 L1990 480"/><path d="M640 150 L2140 480"/><path d="M0 250 H1280"/><path d="M0 300 H1280"/><path d="M0 360 H1280"/><path d="M0 430 H1280"/></g>
+    <rect width="1280" height="440" fill="url(#fade)"/>
+    <rect width="1280" height="440" fill="url(#glow)"/>
+    <rect width="1280" height="440" fill="url(#glow2)"/>
+    <svg x="588" y="56" width="104" height="104" viewBox="0 0 512 512"><defs>
+  <linearGradient id="b-light-slash-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#39FFE7"/><stop offset="1" stop-color="#4F10D6"/></linearGradient>
+  <linearGradient id="b-light-slash-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#1A3948"/><stop offset="1" stop-color="#10132E"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#b-light-slash-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#b-light-slash-inner)"/>
+<path d="M244.806 335.998C236.58 350.381 218.253 355.372 203.87 347.146C189.488 338.92 184.497 320.592 192.723 306.21L267.194 176.002C275.42 161.62 293.747 156.629 308.13 164.855C322.512 173.081 327.503 191.408 319.277 205.791L244.806 335.998Z" fill="white"/></svg>
+    <text x="640" y="258" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-2.6" fill="#111113">slash.tools</text>
+    <text x="640" y="306" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" letter-spacing="-0.2" fill="#5a5a63">Packages, servers and plugins from Slash, for your own projects.</text>
+  <g transform="translate(338 360)">
+    <rect width="142" height="44" rx="22" fill="#111113" fill-opacity="0.03" stroke="#111113" stroke-opacity="0.08"/>
+    <svg x="12" y="10" width="24" height="24" viewBox="0 0 512 512"><defs>
+  <linearGradient id="b-light-web-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#64D2FF"/><stop offset="1" stop-color="#0A3FD6"/></linearGradient>
+  <linearGradient id="b-light-web-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#13314A"/><stop offset="1" stop-color="#0E1530"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#b-light-web-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#b-light-web-inner)"/>
+<g transform="translate(138.24 138.24) scale(9.8133)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.25 15.25 L20 20"/></g></svg>
+    <text x="46" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#5a5a63">Web</text>
+  </g>
+  <g transform="translate(492 360)">
+    <rect width="142" height="44" rx="22" fill="#111113" fill-opacity="0.03" stroke="#111113" stroke-opacity="0.08"/>
+    <svg x="12" y="10" width="24" height="24" viewBox="0 0 512 512"><defs>
+  <linearGradient id="b-light-socket-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#D739FF"/><stop offset="1" stop-color="#4F10D6"/></linearGradient>
+  <linearGradient id="b-light-socket-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#3C1A48"/><stop offset="1" stop-color="#151237"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#b-light-socket-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#b-light-socket-inner)"/>
+<g transform="translate(138.24 138.24) scale(9.8133)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.5" fill="#fff" stroke="none"/><path d="M8.11 15.89 A5.5 5.5 0 0 1 8.11 8.11 M15.89 8.11 A5.5 5.5 0 0 1 15.89 15.89"/><path d="M5.28 18.72 A9.5 9.5 0 0 1 5.28 5.28 M18.72 5.28 A9.5 9.5 0 0 1 18.72 18.72" opacity="0.4"/></g></svg>
+    <text x="46" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#5a5a63">Socket</text>
+  </g>
+  <g transform="translate(646 360)">
+    <rect width="142" height="44" rx="22" fill="#111113" fill-opacity="0.03" stroke="#111113" stroke-opacity="0.08"/>
+    <svg x="12" y="10" width="24" height="24" viewBox="0 0 512 512"><defs>
+  <linearGradient id="b-light-claude-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC46B"/><stop offset="1" stop-color="#FF375F"/></linearGradient>
+  <linearGradient id="b-light-claude-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#47231C"/><stop offset="1" stop-color="#2A1016"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#b-light-claude-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#b-light-claude-inner)"/>
+<g transform="translate(138.24 138.24) scale(9.8133)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.64 18.36 A9 9 0 1 1 18.36 18.36"/><path d="M9.5 10.5 V13.5 M14.5 10.5 V13.5"/></g></svg>
+    <text x="46" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#5a5a63">Claude</text>
+  </g>
+  <g transform="translate(800 360)">
+    <rect width="142" height="44" rx="22" fill="#111113" fill-opacity="0.03" stroke="#111113" stroke-opacity="0.08"/>
+    <svg x="12" y="10" width="24" height="24" viewBox="0 0 512 512"><defs>
+  <linearGradient id="b-light-skills-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#7DF29A"/><stop offset="1" stop-color="#139A4A"/></linearGradient>
+  <linearGradient id="b-light-skills-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#16382A"/><stop offset="1" stop-color="#0D1C17"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#b-light-skills-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#b-light-skills-inner)"/>
+<g transform="translate(138.24 138.24) scale(9.8133)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7.5 9.5 H16.5 M7.5 14.5 H13"/></g></svg>
+    <text x="46" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#5a5a63">Skills</text>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="439" rx="27.5" stroke="#111113" stroke-opacity="0.08"/>
+</svg>

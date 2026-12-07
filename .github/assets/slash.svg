@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+<defs>
+  <linearGradient id="slash-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#39FFE7"/><stop offset="1" stop-color="#4F10D6"/></linearGradient>
+  <linearGradient id="slash-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#1A3948"/><stop offset="1" stop-color="#10132E"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#slash-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#slash-inner)"/>
+<path d="M244.806 335.998C236.58 350.381 218.253 355.372 203.87 347.146C189.488 338.92 184.497 320.592 192.723 306.21L267.194 176.002C275.42 161.62 293.747 156.629 308.13 164.855C322.512 173.081 327.503 191.408 319.277 205.791L244.806 335.998Z" fill="white"/>
+</svg>

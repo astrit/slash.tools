@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+<defs>
+  <linearGradient id="skills-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#7DF29A"/><stop offset="1" stop-color="#139A4A"/></linearGradient>
+  <linearGradient id="skills-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#16382A"/><stop offset="1" stop-color="#0D1C17"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#skills-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#skills-inner)"/>
+<g transform="translate(138.24 138.24) scale(9.8133)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7.5 9.5 H16.5 M7.5 14.5 H13"/></g>
+</svg>

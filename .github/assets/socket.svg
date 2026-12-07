@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+<defs>
+  <linearGradient id="socket-ring" x1="-436.76" y1="-328.911" x2="798.287" y2="772.473" gradientUnits="userSpaceOnUse"><stop stop-color="#D739FF"/><stop offset="1" stop-color="#4F10D6"/></linearGradient>
+  <linearGradient id="socket-inner" x1="88.45" y1="53.18" x2="367.28" y2="492.84" gradientUnits="userSpaceOnUse"><stop stop-color="#3C1A48"/><stop offset="1" stop-color="#151237"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="135" fill="url(#socket-ring)"/>
+<rect x="41" y="41" width="430" height="430" rx="100" fill="url(#socket-inner)"/>
+<g transform="translate(138.24 138.24) scale(9.8133)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.5" fill="#fff" stroke="none"/><path d="M8.11 15.89 A5.5 5.5 0 0 1 8.11 8.11 M15.89 8.11 A5.5 5.5 0 0 1 15.89 15.89"/><path d="M5.28 18.72 A9.5 9.5 0 0 1 5.28 5.28 M18.72 5.28 A9.5 9.5 0 0 1 18.72 18.72" opacity="0.4"/></g>
+</svg>

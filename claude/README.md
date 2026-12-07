@@ -8,6 +8,7 @@ What's inside:
 
 - `slash.mcpb`, the extension that connects Claude to the `slash` command inside Slash.app. It has no tools of its own, so the tools always match the Slash you have.
 - `skills/slash`, which tells Claude how to use those tools: look things up first, name items by id, and wait for your yes.
+- `skills/slash-scripts`, which tells Claude how to write scripts for Slash's Shell extension and use the `slash` command.
 
 Install it in Claude Desktop from Customize, Plugins, or in Claude Code:
 
