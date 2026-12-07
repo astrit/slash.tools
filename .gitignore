@@ -13,3 +13,7 @@ build
 # Rust (socket/server)
 target
 socket/server/data
+
+# Skills installed here by `npx skills add` (the real ones are in skills/)
+.agents/
+skills-lock.json
