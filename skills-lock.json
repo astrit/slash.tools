@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "slash": {
+      "commit": "ad411532d888468df856b8f11985b545b9723afa",
+      "computedHash": "16434425f9306628ec77aab6ebc357f4c5af630914694707f3f46d7275542d83",
+      "skillPath": "skills/slash/SKILL.md",
+      "source": "astrit/slash.tools",
+      "sourceType": "github"
+    },
+    "slash-scripts": {
+      "commit": "ad411532d888468df856b8f11985b545b9723afa",
+      "computedHash": "383c2b515a744b99707cf1a9a27d34b06f158a043643b7ba293a216a837fbab4",
+      "skillPath": "skills/slash-scripts/SKILL.md",
+      "source": "astrit/slash.tools",
+      "sourceType": "github"
+    },
+    "slash-socket": {
+      "commit": "ad411532d888468df856b8f11985b545b9723afa",
+      "computedHash": "89fcf7421c4f38d7c2a867b9313e50a4b5bed06a0118487abbc2c654b5c704ce",
+      "skillPath": "skills/slash-socket/SKILL.md",
+      "source": "astrit/slash.tools",
+      "sourceType": "github"
+    },
+    "slash-web": {
+      "commit": "ad411532d888468df856b8f11985b545b9723afa",
+      "computedHash": "6097d00fe22e857f41111755f1a97cbca61b5a7ad78a3c60f3e0b44f6f664e9e",
+      "skillPath": "skills/slash-web/SKILL.md",
+      "source": "astrit/slash.tools",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
